@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T21:13:15-05:00",
+ "generated_at": "2026-12-01T21:49:45-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
@@ -119,8 +119,8 @@
    "role": "Runs this live map",
    "cluster": "command",
    "status": "active",
-   "last_active": "2026-12-01T21:12:57-05:00",
-   "activity_today": 25
+   "last_active": "2026-12-01T21:38:27-05:00",
+   "activity_today": 36
   },
   {
    "id": "real-estate-bot",
@@ -181,12 +181,22 @@
   {
    "bot": "live-bot-map",
    "label": "finished a step",
-   "at": "2026-12-01T21:12:57-05:00"
+   "at": "2026-12-01T21:38:27-05:00"
   },
   {
    "bot": "live-bot-map",
    "label": "got a new request",
-   "at": "2026-12-01T21:12:50-05:00"
+   "at": "2026-12-01T21:38:22-05:00"
+  },
+  {
+   "bot": "live-bot-map",
+   "label": "got a new request",
+   "at": "2026-12-01T21:14:56-05:00"
+  },
+  {
+   "bot": "live-bot-map",
+   "label": "finished a step",
+   "at": "2026-12-01T21:14:17-05:00"
   },
   {
    "bot": "live-bot-map",
@@ -317,16 +327,6 @@
    "bot": "shorty-short-form-creator",
    "label": "got a new request",
    "at": "2026-12-01T10:37:27-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-01T10:37:25-05:00"
-  },
-  {
-   "bot": "brand-deal-radar",
-   "label": "finished a step",
-   "at": "2026-12-01T10:18:56-05:00"
   }
  ],
  "projects": []
