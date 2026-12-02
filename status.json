@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T08:46:43-05:00",
+ "generated_at": "2026-12-02T09:33:02-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 0,
-  "today": 0
+  "active": 2,
+  "today": 2
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-01T15:09:10-05:00",
-   "activity_today": 0
+   "status": "active",
+   "last_active": "2026-12-02T09:32:51-05:00",
+   "activity_today": 10
   },
   {
    "id": "copy-humanizer",
@@ -154,9 +154,9 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-01T18:57:52-05:00",
-   "activity_today": 0
+   "status": "active",
+   "last_active": "2026-12-02T09:32:38-05:00",
+   "activity_today": 1
   },
   {
    "id": "subway-sales-bot",
@@ -178,6 +178,21 @@
   }
  ],
  "ticker": [
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-02T09:32:51-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-02T09:32:38-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-02T09:32:06-05:00"
+  },
   {
    "bot": "live-bot-map",
    "label": "finished a step",
@@ -312,21 +327,6 @@
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
    "at": "2026-12-01T14:48:59-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-01T14:48:59-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-01T14:48:25-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-01T10:37:27-05:00"
   }
  ],
  "projects": []
