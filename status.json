@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T20:36:33-05:00",
+ "generated_at": "2026-12-01T20:44:23-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
@@ -119,8 +119,8 @@
    "role": "Runs this live map",
    "cluster": "command",
    "status": "active",
-   "last_active": "2026-12-01T20:31:51-05:00",
-   "activity_today": 6
+   "last_active": "2026-12-01T20:43:36-05:00",
+   "activity_today": 11
   },
   {
    "id": "real-estate-bot",
@@ -181,12 +181,12 @@
   {
    "bot": "live-bot-map",
    "label": "finished a step",
-   "at": "2026-12-01T20:31:51-05:00"
+   "at": "2026-12-01T20:43:36-05:00"
   },
   {
    "bot": "live-bot-map",
    "label": "got a new request",
-   "at": "2026-12-01T20:31:14-05:00"
+   "at": "2026-12-01T20:42:06-05:00"
   },
   {
    "bot": "shorty-short-form-creator",
