@@ -1,0 +1,333 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-01T20:36:33-05:00",
+ "tz": "America/New_York",
+ "tz_abbr": "ET",
+ "counts": {
+  "bots": 15,
+  "active": 1,
+  "today": 9
+ },
+ "clusters": [
+  {
+   "id": "command",
+   "name": "Command & Governance",
+   "color": "#a78bfa"
+  },
+  {
+   "id": "content",
+   "name": "Content & Creative",
+   "color": "#f472b6"
+  },
+  {
+   "id": "growth",
+   "name": "Business Growth",
+   "color": "#34d399"
+  },
+  {
+   "id": "realestate",
+   "name": "Real Estate",
+   "color": "#fbbf24"
+  },
+  {
+   "id": "money",
+   "name": "Money & Security",
+   "color": "#60a5fa"
+  },
+  {
+   "id": "personal",
+   "name": "Personal Ops",
+   "color": "#fb923c"
+  }
+ ],
+ "bots": [
+  {
+   "id": "alfred",
+   "name": "Alfred",
+   "role": "Bot org design and audits",
+   "cluster": "command",
+   "status": "idle",
+   "last_active": "2026-11-27T17:47:08-05:00",
+   "activity_today": 0
+  },
+  {
+   "id": "brand-deal-radar",
+   "name": "Brand Deal Radar",
+   "role": "Creator programs and brand leads",
+   "cluster": "growth",
+   "status": "today",
+   "last_active": "2026-12-01T10:18:56-05:00",
+   "activity_today": 10
+  },
+  {
+   "id": "chief-of-staff-bot",
+   "name": "Chief of Staff Bot",
+   "role": "Routing, decisions and follow-through",
+   "cluster": "command",
+   "status": "today",
+   "last_active": "2026-12-01T15:09:10-05:00",
+   "activity_today": 48
+  },
+  {
+   "id": "copy-humanizer",
+   "name": "Copy Humanizer",
+   "role": "Rewrites drafts to sound human",
+   "cluster": "content",
+   "status": "today",
+   "last_active": "2026-12-01T09:21:08-05:00",
+   "activity_today": 3
+  },
+  {
+   "id": "credit-card-max",
+   "name": "Credit Card Max",
+   "role": "Best card to use, perks tracking",
+   "cluster": "money",
+   "status": "dormant",
+   "last_active": "2026-10-26T08:49:58-04:00",
+   "activity_today": 0
+  },
+  {
+   "id": "director",
+   "name": "Director",
+   "role": "Video director for films and ads",
+   "cluster": "content",
+   "status": "idle",
+   "last_active": "2026-11-29T16:06:10-05:00",
+   "activity_today": 0
+  },
+  {
+   "id": "inbox-manager",
+   "name": "Inbox Manager",
+   "role": "Email triage and drafts",
+   "cluster": "personal",
+   "status": "dormant",
+   "last_active": "2026-11-02T09:49:08-05:00",
+   "activity_today": 0
+  },
+  {
+   "id": "librarian-bot",
+   "name": "Librarian Bot",
+   "role": "Keeps standing instructions remembered",
+   "cluster": "command",
+   "status": "today",
+   "last_active": "2026-12-01T09:37:02-05:00",
+   "activity_today": 3
+  },
+  {
+   "id": "live-bot-map",
+   "name": "Live Bot Map",
+   "role": "Runs this live map",
+   "cluster": "command",
+   "status": "active",
+   "last_active": "2026-12-01T20:31:51-05:00",
+   "activity_today": 6
+  },
+  {
+   "id": "real-estate-bot",
+   "name": "Real Estate Bot",
+   "role": "Finds office-park tenants",
+   "cluster": "realestate",
+   "status": "today",
+   "last_active": "2026-12-01T09:46:00-05:00",
+   "activity_today": 17
+  },
+  {
+   "id": "security-bot",
+   "name": "Security Bot",
+   "role": "Account, device and spend checks",
+   "cluster": "money",
+   "status": "idle",
+   "last_active": "2026-11-30T09:11:10-05:00",
+   "activity_today": 0
+  },
+  {
+   "id": "seo-bot",
+   "name": "SEO Bot",
+   "role": "Draft-only SEO for the office park site",
+   "cluster": "realestate",
+   "status": "today",
+   "last_active": "2026-12-01T09:44:35-05:00",
+   "activity_today": 10
+  },
+  {
+   "id": "shorty-short-form-creator",
+   "name": "Shorty · Short-Form creator",
+   "role": "Short-form videos, end to end",
+   "cluster": "content",
+   "status": "recent",
+   "last_active": "2026-12-01T18:57:52-05:00",
+   "activity_today": 291
+  },
+  {
+   "id": "subway-sales-bot",
+   "name": "Subway sales bot",
+   "role": "Weekly restaurant growth digest",
+   "cluster": "growth",
+   "status": "today",
+   "last_active": "2026-12-01T09:38:02-05:00",
+   "activity_today": 6
+  },
+  {
+   "id": "tesla-bot",
+   "name": "Tesla Bot",
+   "role": "Car climate control by voice",
+   "cluster": "personal",
+   "status": "idle",
+   "last_active": "2026-11-29T14:08:47-05:00",
+   "activity_today": 0
+  }
+ ],
+ "ticker": [
+  {
+   "bot": "live-bot-map",
+   "label": "finished a step",
+   "at": "2026-12-01T20:31:51-05:00"
+  },
+  {
+   "bot": "live-bot-map",
+   "label": "got a new request",
+   "at": "2026-12-01T20:31:14-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T18:57:52-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T18:54:01-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T18:37:04-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T18:31:19-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T18:16:08-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T18:04:51-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T17:47:29-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T17:44:42-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T17:19:18-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T17:13:35-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T16:59:05-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T16:51:12-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T15:34:09-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T15:33:48-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T15:11:46-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T15:11:20-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-01T15:09:10-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-01T15:09:02-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T14:51:46-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-01T14:48:59-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T14:48:59-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-01T14:48:25-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T10:37:27-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T10:37:25-05:00"
+  },
+  {
+   "bot": "brand-deal-radar",
+   "label": "finished a step",
+   "at": "2026-12-01T10:18:56-05:00"
+  },
+  {
+   "bot": "brand-deal-radar",
+   "label": "got a new request",
+   "at": "2026-12-01T10:18:43-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-01T10:15:19-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-01T10:15:04-05:00"
+  }
+ ],
+ "projects": []
+}

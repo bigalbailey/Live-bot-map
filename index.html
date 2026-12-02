@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Bot Map</title><meta name="robots" content="noindex"><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><h1>Live <span>Bot</span> Map</h1>
+<div class="stat"><b id="c-bots">–</b> bots · <b id="c-today">–</b> active today · <b id="c-active">–</b> live now</div>
+<div class="spacer"></div><input id="search" type="search" placeholder="Search bots or roles…" autocomplete="off">
+<div class="stat"><span id="clock">--:--</span> <span class="tz"></span></div>
+<nav><a href="index.html" class="on">Map</a><a href="list.html">List</a></nav></header>
+<div id="banner"></div>
+<div id="map"><svg id="svg" aria-label="Map of bots grouped by role"></svg><div id="tip"></div>
+<div id="legend"><span><i style="background:#22c55e"></i>Live now</span><span><i style="background:#38bdf8"></i>Last 2 h</span><span><i style="background:#a3e635"></i>Today</span><span><i style="background:#64748b"></i>Quiet</span><span id="updated"></span></div></div>
+<footer><div class="tag">ACTIVITY</div><div id="ticker"></div></footer>
+<script src="config.js"></script><script src="common.js"></script><script src="map.js"></script>
+</body></html>
