@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T23:43:12-05:00",
+ "generated_at": "2026-12-02T00:00:01-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 9
+  "today": 0
  },
  "clusters": [
   {
@@ -55,27 +55,27 @@
    "name": "Brand Deal Radar",
    "role": "Creator programs and brand leads",
    "cluster": "growth",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T10:18:56-05:00",
-   "activity_today": 10
+   "activity_today": 0
   },
   {
    "id": "chief-of-staff-bot",
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T15:09:10-05:00",
-   "activity_today": 48
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
    "name": "Copy Humanizer",
    "role": "Rewrites drafts to sound human",
    "cluster": "content",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T09:21:08-05:00",
-   "activity_today": 3
+   "activity_today": 0
   },
   {
    "id": "credit-card-max",
@@ -109,27 +109,27 @@
    "name": "Librarian Bot",
    "role": "Keeps standing instructions remembered",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T09:37:02-05:00",
-   "activity_today": 3
+   "activity_today": 0
   },
   {
    "id": "live-bot-map",
    "name": "Live Bot Map",
    "role": "Runs this live map",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T21:38:27-05:00",
-   "activity_today": 36
+   "activity_today": 0
   },
   {
    "id": "real-estate-bot",
    "name": "Real Estate Bot",
    "role": "Finds office-park tenants",
    "cluster": "realestate",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T09:46:00-05:00",
-   "activity_today": 17
+   "activity_today": 0
   },
   {
    "id": "security-bot",
@@ -145,27 +145,27 @@
    "name": "SEO Bot",
    "role": "Draft-only SEO for the office park site",
    "cluster": "realestate",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T09:44:35-05:00",
-   "activity_today": 10
+   "activity_today": 0
   },
   {
    "id": "shorty-short-form-creator",
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T18:57:52-05:00",
-   "activity_today": 291
+   "activity_today": 0
   },
   {
    "id": "subway-sales-bot",
    "name": "Subway sales bot",
    "role": "Weekly restaurant growth digest",
    "cluster": "growth",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-01T09:38:02-05:00",
-   "activity_today": 6
+   "activity_today": 0
   },
   {
    "id": "tesla-bot",
