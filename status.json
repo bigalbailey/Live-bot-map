@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T23:49:06-05:00",
+ "generated_at": "2026-12-03T00:19:31-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 2
+  "today": 0
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-02T09:32:51-05:00",
-   "activity_today": 10
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
@@ -154,9 +154,9 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-02T09:32:38-05:00",
-   "activity_today": 1
+   "activity_today": 0
   },
   {
    "id": "subway-sales-bot",
