@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T11:00:17-05:00",
+ "generated_at": "2026-12-03T11:19:02-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
@@ -163,7 +163,7 @@
    "name": "Subway sales bot",
    "role": "Weekly restaurant growth digest",
    "cluster": "growth",
-   "status": "recent",
+   "status": "today",
    "last_active": "2026-12-03T09:09:31-05:00",
    "activity_today": 5
   },
