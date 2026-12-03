@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T09:41:25-05:00",
+ "generated_at": "2026-12-03T10:00:36-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 2,
+  "active": 0,
   "today": 4
  },
  "clusters": [
@@ -64,7 +64,7 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "active",
+   "status": "recent",
    "last_active": "2026-12-03T09:40:16-05:00",
    "activity_today": 35
   },
@@ -154,7 +154,7 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "active",
+   "status": "recent",
    "last_active": "2026-12-03T09:30:58-05:00",
    "activity_today": 3
   },
