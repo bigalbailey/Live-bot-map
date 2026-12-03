@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T16:32:16-05:00",
+ "generated_at": "2026-12-03T17:32:33-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
@@ -322,11 +322,6 @@
    "bot": "shorty-short-form-creator",
    "label": "got a new request",
    "at": "2026-12-01T17:44:42-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-01T17:19:18-05:00"
   }
  ],
  "projects": []
