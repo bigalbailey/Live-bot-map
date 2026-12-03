@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T06:49:00-05:00",
+ "generated_at": "2026-12-03T07:43:27-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 0,
-  "today": 0
+  "active": 1,
+  "today": 1
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-02T09:32:51-05:00",
-   "activity_today": 0
+   "status": "active",
+   "last_active": "2026-12-03T07:35:01-05:00",
+   "activity_today": 1
   },
   {
    "id": "copy-humanizer",
@@ -178,6 +178,11 @@
   }
  ],
  "ticker": [
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-03T07:35:01-05:00"
+  },
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
@@ -322,11 +327,6 @@
    "bot": "shorty-short-form-creator",
    "label": "finished a step",
    "at": "2026-12-01T14:51:46-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-01T14:48:59-05:00"
   }
  ],
  "projects": []
