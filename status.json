@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T09:25:15-05:00",
+ "generated_at": "2026-12-03T09:41:25-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 0,
-  "today": 3
+  "active": 2,
+  "today": 4
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "recent",
-   "last_active": "2026-12-03T07:35:01-05:00",
-   "activity_today": 1
+   "status": "active",
+   "last_active": "2026-12-03T09:40:16-05:00",
+   "activity_today": 35
   },
   {
    "id": "copy-humanizer",
@@ -154,9 +154,9 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-02T09:32:38-05:00",
-   "activity_today": 0
+   "status": "active",
+   "last_active": "2026-12-03T09:30:58-05:00",
+   "activity_today": 3
   },
   {
    "id": "subway-sales-bot",
@@ -178,6 +178,26 @@
   }
  ],
  "ticker": [
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-03T09:40:16-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-03T09:40:13-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-03T09:30:58-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-03T09:29:55-05:00"
+  },
   {
    "bot": "subway-sales-bot",
    "label": "finished a step",
@@ -307,26 +327,6 @@
    "bot": "shorty-short-form-creator",
    "label": "finished a step",
    "at": "2026-12-01T16:59:05-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-01T16:51:12-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-01T15:34:09-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-01T15:33:48-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-01T15:11:46-05:00"
   }
  ],
  "projects": []
