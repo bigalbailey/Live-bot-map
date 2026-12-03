@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T10:40:36-05:00",
+ "generated_at": "2026-12-03T11:00:17-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 1,
+  "active": 0,
   "today": 4
  },
  "clusters": [
@@ -64,16 +64,16 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "active",
-   "last_active": "2026-12-03T10:40:27-05:00",
-   "activity_today": 46
+   "status": "recent",
+   "last_active": "2026-12-03T10:41:19-05:00",
+   "activity_today": 48
   },
   {
    "id": "copy-humanizer",
    "name": "Copy Humanizer",
    "role": "Rewrites drafts to sound human",
    "cluster": "content",
-   "status": "recent",
+   "status": "today",
    "last_active": "2026-12-03T08:51:57-05:00",
    "activity_today": 3
   },
@@ -181,12 +181,12 @@
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
-   "at": "2026-12-03T10:40:27-05:00"
+   "at": "2026-12-03T10:41:19-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
    "label": "got a new request",
-   "at": "2026-12-03T10:40:09-05:00"
+   "at": "2026-12-03T10:41:05-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
