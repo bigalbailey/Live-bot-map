@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T17:55:18-05:00",
+ "generated_at": "2026-12-04T18:55:35-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 0,
+  "active": 1,
   "today": 2
  },
  "clusters": [
@@ -154,9 +154,9 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "today",
-   "last_active": "2026-12-04T10:27:20-05:00",
-   "activity_today": 62
+   "status": "active",
+   "last_active": "2026-12-04T18:55:28-05:00",
+   "activity_today": 71
   },
   {
    "id": "subway-sales-bot",
@@ -178,6 +178,16 @@
   }
  ],
  "ticker": [
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-04T18:55:28-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-04T18:54:59-05:00"
+  },
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
