@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T17:34:49-05:00",
+ "generated_at": "2026-12-04T17:55:18-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
@@ -46,7 +46,7 @@
    "name": "Alfred",
    "role": "Bot org design and audits",
    "cluster": "command",
-   "status": "idle",
+   "status": "dormant",
    "last_active": "2026-11-27T17:47:08-05:00",
    "activity_today": 0
   },
