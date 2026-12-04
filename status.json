@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T10:45:43-05:00",
+ "generated_at": "2026-12-04T11:00:20-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
@@ -65,8 +65,8 @@
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
    "status": "active",
-   "last_active": "2026-12-04T10:45:12-05:00",
-   "activity_today": 9
+   "last_active": "2026-12-04T10:53:01-05:00",
+   "activity_today": 19
   },
   {
    "id": "copy-humanizer",
@@ -181,12 +181,12 @@
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
-   "at": "2026-12-04T10:45:12-05:00"
+   "at": "2026-12-04T10:53:01-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
    "label": "got a new request",
-   "at": "2026-12-04T10:45:05-05:00"
+   "at": "2026-12-04T10:52:35-05:00"
   },
   {
    "bot": "shorty-short-form-creator",
