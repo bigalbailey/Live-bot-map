@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T20:48:35-05:00",
+ "generated_at": "2026-12-03T20:59:00-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
@@ -267,11 +267,6 @@
    "bot": "live-bot-map",
    "label": "finished a step",
    "at": "2026-12-01T21:14:17-05:00"
-  },
-  {
-   "bot": "live-bot-map",
-   "label": "finished a step",
-   "at": "2026-12-01T20:50:57-05:00"
   }
  ],
  "projects": []
