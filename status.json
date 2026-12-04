@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T22:55:16-05:00",
+ "generated_at": "2026-12-04T00:00:32-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 4
+  "today": 1
  },
  "clusters": [
   {
@@ -64,18 +64,18 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-03T10:41:19-05:00",
-   "activity_today": 48
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
    "name": "Copy Humanizer",
    "role": "Rewrites drafts to sound human",
    "cluster": "content",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-03T08:51:57-05:00",
-   "activity_today": 3
+   "activity_today": 0
   },
   {
    "id": "credit-card-max",
@@ -156,16 +156,16 @@
    "cluster": "content",
    "status": "recent",
    "last_active": "2026-12-03T22:35:03-05:00",
-   "activity_today": 13
+   "activity_today": 0
   },
   {
    "id": "subway-sales-bot",
    "name": "Subway sales bot",
    "role": "Weekly restaurant growth digest",
    "cluster": "growth",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-03T09:09:31-05:00",
-   "activity_today": 5
+   "activity_today": 0
   },
   {
    "id": "tesla-bot",
