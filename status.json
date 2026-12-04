@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T00:00:32-05:00",
+ "generated_at": "2026-12-04T00:45:06-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 1
+  "today": 0
  },
  "clusters": [
   {
@@ -154,7 +154,7 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "recent",
+   "status": "idle",
    "last_active": "2026-12-03T22:35:03-05:00",
    "activity_today": 0
   },
