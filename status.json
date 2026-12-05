@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T19:48:18-05:00",
+ "generated_at": "2026-12-05T07:33:02-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 2,
-  "today": 2
+  "active": 0,
+  "today": 0
  },
  "clusters": [
   {
@@ -56,7 +56,7 @@
    "role": "Creator programs and brand leads",
    "cluster": "growth",
    "status": "idle",
-   "last_active": "2026-12-01T10:18:56-05:00",
+   "last_active": "2026-12-04T19:52:12-05:00",
    "activity_today": 0
   },
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "active",
-   "last_active": "2026-12-04T19:47:52-05:00",
-   "activity_today": 35
+   "status": "idle",
+   "last_active": "2026-12-04T19:58:23-05:00",
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
@@ -100,8 +100,8 @@
    "name": "Inbox Manager",
    "role": "Email triage and drafts",
    "cluster": "personal",
-   "status": "dormant",
-   "last_active": "2026-11-02T09:49:08-05:00",
+   "status": "idle",
+   "last_active": "2026-12-04T19:57:55-05:00",
    "activity_today": 0
   },
   {
@@ -110,7 +110,7 @@
    "role": "Keeps standing instructions remembered",
    "cluster": "command",
    "status": "idle",
-   "last_active": "2026-12-01T09:37:02-05:00",
+   "last_active": "2026-12-04T19:55:26-05:00",
    "activity_today": 0
   },
   {
@@ -119,7 +119,7 @@
    "role": "Runs this live map",
    "cluster": "command",
    "status": "idle",
-   "last_active": "2026-12-01T21:38:27-05:00",
+   "last_active": "2026-12-04T19:52:23-05:00",
    "activity_today": 0
   },
   {
@@ -146,7 +146,7 @@
    "role": "Draft-only SEO for the office park site",
    "cluster": "realestate",
    "status": "idle",
-   "last_active": "2026-12-01T09:44:35-05:00",
+   "last_active": "2026-12-04T19:58:38-05:00",
    "activity_today": 0
   },
   {
@@ -154,9 +154,9 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "active",
-   "last_active": "2026-12-04T19:47:30-05:00",
-   "activity_today": 152
+   "status": "idle",
+   "last_active": "2026-12-04T20:53:52-05:00",
+   "activity_today": 0
   },
   {
    "id": "subway-sales-bot",
@@ -164,7 +164,7 @@
    "role": "Weekly restaurant growth digest",
    "cluster": "growth",
    "status": "idle",
-   "last_active": "2026-12-03T09:09:31-05:00",
+   "last_active": "2026-12-04T19:55:34-05:00",
    "activity_today": 0
   },
   {
@@ -179,44 +179,139 @@
  ],
  "ticker": [
   {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-04T20:53:52-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-04T20:47:41-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-04T20:33:21-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-04T20:17:05-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-04T20:13:03-05:00"
+  },
+  {
+   "bot": "seo-bot",
+   "label": "finished a step",
+   "at": "2026-12-04T19:58:38-05:00"
+  },
+  {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
-   "at": "2026-12-04T19:47:52-05:00"
+   "at": "2026-12-04T19:58:23-05:00"
+  },
+  {
+   "bot": "seo-bot",
+   "label": "got a new request",
+   "at": "2026-12-04T19:58:22-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
    "label": "got a new request",
-   "at": "2026-12-04T19:47:37-05:00"
+   "at": "2026-12-04T19:57:56-05:00"
   },
   {
-   "bot": "shorty-short-form-creator",
+   "bot": "inbox-manager",
    "label": "finished a step",
-   "at": "2026-12-04T19:47:30-05:00"
+   "at": "2026-12-04T19:57:55-05:00"
+  },
+  {
+   "bot": "inbox-manager",
+   "label": "got a new request",
+   "at": "2026-12-04T19:57:28-05:00"
+  },
+  {
+   "bot": "subway-sales-bot",
+   "label": "finished a step",
+   "at": "2026-12-04T19:55:34-05:00"
+  },
+  {
+   "bot": "librarian-bot",
+   "label": "finished a step",
+   "at": "2026-12-04T19:55:26-05:00"
+  },
+  {
+   "bot": "librarian-bot",
+   "label": "got a new request",
+   "at": "2026-12-04T19:55:10-05:00"
+  },
+  {
+   "bot": "subway-sales-bot",
+   "label": "got a new request",
+   "at": "2026-12-04T19:54:09-05:00"
   },
   {
    "bot": "shorty-short-form-creator",
    "label": "got a new request",
-   "at": "2026-12-04T19:47:26-05:00"
+   "at": "2026-12-04T19:54:01-05:00"
+  },
+  {
+   "bot": "live-bot-map",
+   "label": "finished a step",
+   "at": "2026-12-04T19:52:23-05:00"
+  },
+  {
+   "bot": "brand-deal-radar",
+   "label": "finished a step",
+   "at": "2026-12-04T19:52:12-05:00"
   },
   {
    "bot": "shorty-short-form-creator",
    "label": "finished a step",
-   "at": "2026-12-04T19:25:54-05:00"
+   "at": "2026-12-04T19:52:00-05:00"
+  },
+  {
+   "bot": "brand-deal-radar",
+   "label": "got a new request",
+   "at": "2026-12-04T19:51:51-05:00"
+  },
+  {
+   "bot": "live-bot-map",
+   "label": "got a new request",
+   "at": "2026-12-04T19:51:49-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-04T19:36:09-05:00"
   },
   {
    "bot": "shorty-short-form-creator",
    "label": "got a new request",
-   "at": "2026-12-04T19:25:34-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-04T19:05:08-05:00"
+   "at": "2026-12-04T19:32:20-05:00"
   },
   {
    "bot": "shorty-short-form-creator",
    "label": "finished a step",
-   "at": "2026-12-04T19:04:55-05:00"
+   "at": "2026-12-04T19:30:48-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-04T19:12:07-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-04T19:09:55-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-04T18:51:37-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
@@ -232,86 +327,6 @@
    "bot": "shorty-short-form-creator",
    "label": "finished a step",
    "at": "2026-12-04T10:27:20-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-04T10:26:54-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-04T10:06:45-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-04T10:06:40-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-03T22:35:03-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-03T22:34:52-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-03T10:41:19-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-03T10:41:05-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-03T09:40:16-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-03T09:40:13-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-03T09:30:58-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-03T09:29:55-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "finished a step",
-   "at": "2026-12-03T09:09:31-05:00"
-  },
-  {
-   "bot": "copy-humanizer",
-   "label": "finished a step",
-   "at": "2026-12-03T08:51:57-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "got a new request",
-   "at": "2026-12-03T08:51:56-05:00"
-  },
-  {
-   "bot": "copy-humanizer",
-   "label": "got a new request",
-   "at": "2026-12-03T08:51:35-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-03T07:35:01-05:00"
   }
  ],
  "projects": []
