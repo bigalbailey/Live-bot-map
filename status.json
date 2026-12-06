@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T18:18:10-05:00",
+ "generated_at": "2026-12-06T07:25:22-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 2
+  "today": 0
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "recent",
+   "status": "idle",
    "last_active": "2026-12-05T17:33:56-05:00",
-   "activity_today": 21
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
@@ -172,12 +172,22 @@
    "name": "Tesla Bot",
    "role": "Car climate control by voice",
    "cluster": "personal",
-   "status": "recent",
-   "last_active": "2026-12-05T17:36:32-05:00",
-   "activity_today": 5
+   "status": "idle",
+   "last_active": "2026-12-05T19:28:50-05:00",
+   "activity_today": 0
   }
  ],
  "ticker": [
+  {
+   "bot": "tesla-bot",
+   "label": "got a new request",
+   "at": "2026-12-05T19:28:50-05:00"
+  },
+  {
+   "bot": "tesla-bot",
+   "label": "finished a step",
+   "at": "2026-12-05T19:28:30-05:00"
+  },
   {
    "bot": "tesla-bot",
    "label": "got a new request",
@@ -317,16 +327,6 @@
    "bot": "chief-of-staff-bot",
    "label": "got a new request",
    "at": "2026-12-04T19:36:09-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-04T19:32:20-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-04T19:30:48-05:00"
   }
  ],
  "projects": []
