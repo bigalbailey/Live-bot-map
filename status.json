@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T07:25:22-05:00",
+ "generated_at": "2026-12-06T18:10:21-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 0
+  "today": 1
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-05T17:33:56-05:00",
-   "activity_today": 0
+   "status": "today",
+   "last_active": "2026-12-06T10:40:14-05:00",
+   "activity_today": 15
   },
   {
    "id": "copy-humanizer",
@@ -91,7 +91,7 @@
    "name": "Director",
    "role": "Video director for films and ads",
    "cluster": "content",
-   "status": "idle",
+   "status": "dormant",
    "last_active": "2026-11-29T16:06:10-05:00",
    "activity_today": 0
   },
@@ -178,6 +178,11 @@
   }
  ],
  "ticker": [
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-06T10:40:14-05:00"
+  },
   {
    "bot": "tesla-bot",
    "label": "got a new request",
@@ -322,11 +327,6 @@
    "bot": "live-bot-map",
    "label": "got a new request",
    "at": "2026-12-04T19:51:49-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-04T19:36:09-05:00"
   }
  ],
  "projects": []
