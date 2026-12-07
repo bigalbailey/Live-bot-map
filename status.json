@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T18:10:21-05:00",
+ "generated_at": "2026-12-07T07:30:05-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 1
+  "today": 0
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-06T10:40:14-05:00",
-   "activity_today": 15
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
@@ -217,116 +217,6 @@
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
    "at": "2026-12-05T10:36:30-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-05T07:23:48-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-04T20:53:52-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-04T20:47:41-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-04T20:33:21-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-04T20:17:05-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-04T20:13:03-05:00"
-  },
-  {
-   "bot": "seo-bot",
-   "label": "finished a step",
-   "at": "2026-12-04T19:58:38-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-04T19:58:23-05:00"
-  },
-  {
-   "bot": "seo-bot",
-   "label": "got a new request",
-   "at": "2026-12-04T19:58:22-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-04T19:57:56-05:00"
-  },
-  {
-   "bot": "inbox-manager",
-   "label": "finished a step",
-   "at": "2026-12-04T19:57:55-05:00"
-  },
-  {
-   "bot": "inbox-manager",
-   "label": "got a new request",
-   "at": "2026-12-04T19:57:28-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "finished a step",
-   "at": "2026-12-04T19:55:34-05:00"
-  },
-  {
-   "bot": "librarian-bot",
-   "label": "finished a step",
-   "at": "2026-12-04T19:55:26-05:00"
-  },
-  {
-   "bot": "librarian-bot",
-   "label": "got a new request",
-   "at": "2026-12-04T19:55:10-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "got a new request",
-   "at": "2026-12-04T19:54:09-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-04T19:54:01-05:00"
-  },
-  {
-   "bot": "live-bot-map",
-   "label": "finished a step",
-   "at": "2026-12-04T19:52:23-05:00"
-  },
-  {
-   "bot": "brand-deal-radar",
-   "label": "finished a step",
-   "at": "2026-12-04T19:52:12-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-04T19:52:00-05:00"
-  },
-  {
-   "bot": "brand-deal-radar",
-   "label": "got a new request",
-   "at": "2026-12-04T19:51:51-05:00"
-  },
-  {
-   "bot": "live-bot-map",
-   "label": "got a new request",
-   "at": "2026-12-04T19:51:49-05:00"
   }
  ],
  "projects": []
