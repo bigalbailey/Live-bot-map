@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T09:47:41-05:00",
+ "generated_at": "2026-12-08T18:17:24-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
-  "active": 2,
+  "active": 0,
   "today": 7
  },
  "clusters": [
@@ -46,7 +46,7 @@
    "name": "Alfred",
    "role": "Bot org design and audits",
    "cluster": "command",
-   "status": "recent",
+   "status": "today",
    "last_active": "2026-12-08T09:31:47-05:00",
    "activity_today": 3
   },
@@ -55,7 +55,7 @@
    "name": "Brand Deal Radar",
    "role": "Creator programs and brand leads",
    "cluster": "growth",
-   "status": "recent",
+   "status": "today",
    "last_active": "2026-12-08T09:26:56-05:00",
    "activity_today": 1
   },
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "active",
-   "last_active": "2026-12-08T09:46:53-05:00",
-   "activity_today": 55
+   "status": "today",
+   "last_active": "2026-12-08T15:17:17-05:00",
+   "activity_today": 82
   },
   {
    "id": "copy-humanizer",
@@ -109,7 +109,7 @@
    "name": "Librarian Bot",
    "role": "Keeps standing instructions remembered",
    "cluster": "command",
-   "status": "recent",
+   "status": "today",
    "last_active": "2026-12-08T09:20:22-05:00",
    "activity_today": 1
   },
@@ -118,9 +118,9 @@
    "name": "Live Bot Map",
    "role": "Runs this live map",
    "cluster": "command",
-   "status": "active",
-   "last_active": "2026-12-08T09:47:31-05:00",
-   "activity_today": 2
+   "status": "today",
+   "last_active": "2026-12-08T09:48:42-05:00",
+   "activity_today": 3
   },
   {
    "id": "real-estate-bot",
@@ -136,7 +136,7 @@
    "name": "Security Bot",
    "role": "Account, device and spend checks",
    "cluster": "money",
-   "status": "recent",
+   "status": "today",
    "last_active": "2026-12-08T09:20:56-05:00",
    "activity_today": 4
   },
@@ -154,7 +154,7 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "recent",
+   "status": "today",
    "last_active": "2026-12-08T09:22:03-05:00",
    "activity_today": 3
   },
@@ -179,9 +179,34 @@
  ],
  "ticker": [
   {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-08T15:17:17-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-08T15:17:05-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-08T12:38:07-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-08T12:26:39-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-08T10:34:02-05:00"
+  },
+  {
    "bot": "live-bot-map",
    "label": "finished a step",
-   "at": "2026-12-08T09:47:31-05:00"
+   "at": "2026-12-08T09:48:42-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
@@ -202,6 +227,11 @@
    "bot": "alfred",
    "label": "got a new request",
    "at": "2026-12-08T09:30:36-05:00"
+  },
+  {
+   "bot": "live-bot-map",
+   "label": "finished a step",
+   "at": "2026-12-08T09:28:01-05:00"
   },
   {
    "bot": "brand-deal-radar",
@@ -297,36 +327,6 @@
    "bot": "security-bot",
    "label": "finished a step",
    "at": "2026-12-07T11:36:18-05:00"
-  },
-  {
-   "bot": "credit-card-max",
-   "label": "got a new request",
-   "at": "2026-12-07T11:36:13-05:00"
-  },
-  {
-   "bot": "brand-deal-radar",
-   "label": "got a new request",
-   "at": "2026-12-07T11:36:11-05:00"
-  },
-  {
-   "bot": "live-bot-map",
-   "label": "got a new request",
-   "at": "2026-12-07T11:36:10-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "got a new request",
-   "at": "2026-12-07T11:36:08-05:00"
-  },
-  {
-   "bot": "security-bot",
-   "label": "got a new request",
-   "at": "2026-12-07T11:36:07-05:00"
-  },
-  {
-   "bot": "librarian-bot",
-   "label": "got a new request",
-   "at": "2026-12-07T11:36:05-05:00"
   }
  ],
  "projects": []
