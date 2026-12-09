@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T18:17:24-05:00",
+ "generated_at": "2026-12-09T07:31:29-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 7
+  "today": 0
  },
  "clusters": [
   {
@@ -46,27 +46,27 @@
    "name": "Alfred",
    "role": "Bot org design and audits",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-08T09:31:47-05:00",
-   "activity_today": 3
+   "activity_today": 0
   },
   {
    "id": "brand-deal-radar",
    "name": "Brand Deal Radar",
    "role": "Creator programs and brand leads",
    "cluster": "growth",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-08T09:26:56-05:00",
-   "activity_today": 1
+   "activity_today": 0
   },
   {
    "id": "chief-of-staff-bot",
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "today",
-   "last_active": "2026-12-08T15:17:17-05:00",
-   "activity_today": 82
+   "status": "idle",
+   "last_active": "2026-12-08T20:59:27-05:00",
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
@@ -109,18 +109,18 @@
    "name": "Librarian Bot",
    "role": "Keeps standing instructions remembered",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-08T09:20:22-05:00",
-   "activity_today": 1
+   "activity_today": 0
   },
   {
    "id": "live-bot-map",
    "name": "Live Bot Map",
    "role": "Runs this live map",
    "cluster": "command",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-08T09:48:42-05:00",
-   "activity_today": 3
+   "activity_today": 0
   },
   {
    "id": "real-estate-bot",
@@ -136,9 +136,9 @@
    "name": "Security Bot",
    "role": "Account, device and spend checks",
    "cluster": "money",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-08T09:20:56-05:00",
-   "activity_today": 4
+   "activity_today": 0
   },
   {
    "id": "seo-bot",
@@ -154,9 +154,9 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "today",
+   "status": "idle",
    "last_active": "2026-12-08T09:22:03-05:00",
-   "activity_today": 3
+   "activity_today": 0
   },
   {
    "id": "subway-sales-bot",
@@ -178,6 +178,21 @@
   }
  ],
  "ticker": [
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-08T20:59:27-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-08T20:58:56-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-08T19:48:16-05:00"
+  },
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
@@ -312,21 +327,6 @@
    "bot": "librarian-bot",
    "label": "finished a step",
    "at": "2026-12-07T11:36:23-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:22-05:00"
-  },
-  {
-   "bot": "credit-card-max",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:19-05:00"
-  },
-  {
-   "bot": "security-bot",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:18-05:00"
   }
  ],
  "projects": []
