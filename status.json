@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T07:31:29-05:00",
+ "generated_at": "2026-12-09T18:10:23-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 0
+  "today": 1
  },
  "clusters": [
   {
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-08T20:59:27-05:00",
-   "activity_today": 0
+   "status": "today",
+   "last_active": "2026-12-09T12:35:17-05:00",
+   "activity_today": 73
   },
   {
    "id": "copy-humanizer",
@@ -181,6 +181,51 @@
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
+   "at": "2026-12-09T12:35:17-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-09T12:35:07-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-09T11:05:36-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-09T11:05:28-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-09T10:33:37-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-09T10:16:03-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-09T10:03:51-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-09T09:31:55-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-09T09:31:22-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
    "at": "2026-12-08T20:59:27-05:00"
   },
   {
@@ -282,51 +327,6 @@
    "bot": "security-bot",
    "label": "got a new request",
    "at": "2026-12-08T09:20:40-05:00"
-  },
-  {
-   "bot": "librarian-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T09:20:22-05:00"
-  },
-  {
-   "bot": "librarian-bot",
-   "label": "finished a step",
-   "at": "2026-12-07T12:49:49-05:00"
-  },
-  {
-   "bot": "security-bot",
-   "label": "finished a step",
-   "at": "2026-12-07T12:49:36-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:44-05:00"
-  },
-  {
-   "bot": "brand-deal-radar",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:37-05:00"
-  },
-  {
-   "bot": "live-bot-map",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:33-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-07T11:36:33-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:26-05:00"
-  },
-  {
-   "bot": "librarian-bot",
-   "label": "finished a step",
-   "at": "2026-12-07T11:36:23-05:00"
   }
  ],
  "projects": []
