@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T18:10:23-05:00",
+ "generated_at": "2026-12-10T07:30:28-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 15,
   "active": 0,
-  "today": 1
+  "today": 0
  },
  "clusters": [
   {
@@ -46,8 +46,8 @@
    "name": "Alfred",
    "role": "Bot org design and audits",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-08T09:31:47-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -55,8 +55,8 @@
    "name": "Brand Deal Radar",
    "role": "Creator programs and brand leads",
    "cluster": "growth",
-   "status": "idle",
-   "last_active": "2026-12-08T09:26:56-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -64,17 +64,17 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "today",
-   "last_active": "2026-12-09T12:35:17-05:00",
-   "activity_today": 73
+   "status": "dormant",
+   "last_active": "2026-09-14T09:31:13-04:00",
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
    "name": "Copy Humanizer",
    "role": "Rewrites drafts to sound human",
    "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-03T08:51:57-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -82,8 +82,8 @@
    "name": "Credit Card Max",
    "role": "Best card to use, perks tracking",
    "cluster": "money",
-   "status": "idle",
-   "last_active": "2026-12-07T11:36:19-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -91,8 +91,8 @@
    "name": "Director",
    "role": "Video director for films and ads",
    "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-07T09:24:57-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -100,8 +100,8 @@
    "name": "Inbox Manager",
    "role": "Email triage and drafts",
    "cluster": "personal",
-   "status": "idle",
-   "last_active": "2026-12-07T09:24:59-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -109,8 +109,8 @@
    "name": "Librarian Bot",
    "role": "Keeps standing instructions remembered",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-08T09:20:22-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -118,8 +118,8 @@
    "name": "Live Bot Map",
    "role": "Runs this live map",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-08T09:48:42-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -127,8 +127,8 @@
    "name": "Real Estate Bot",
    "role": "Finds office-park tenants",
    "cluster": "realestate",
-   "status": "idle",
-   "last_active": "2026-12-07T09:24:46-05:00",
+   "status": "dormant",
+   "last_active": "2026-09-14T10:12:04-04:00",
    "activity_today": 0
   },
   {
@@ -136,8 +136,8 @@
    "name": "Security Bot",
    "role": "Account, device and spend checks",
    "cluster": "money",
-   "status": "idle",
-   "last_active": "2026-12-08T09:20:56-05:00",
+   "status": "dormant",
+   "last_active": "2026-09-10T16:09:43-04:00",
    "activity_today": 0
   },
   {
@@ -145,8 +145,8 @@
    "name": "SEO Bot",
    "role": "Draft-only SEO for the office park site",
    "cluster": "realestate",
-   "status": "idle",
-   "last_active": "2026-12-07T09:26:41-05:00",
+   "status": "dormant",
+   "last_active": "2026-09-10T16:08:58-04:00",
    "activity_today": 0
   },
   {
@@ -154,8 +154,8 @@
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-08T09:22:03-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   },
   {
@@ -163,8 +163,8 @@
    "name": "Subway sales bot",
    "role": "Weekly restaurant growth digest",
    "cluster": "growth",
-   "status": "idle",
-   "last_active": "2026-12-07T11:36:22-05:00",
+   "status": "dormant",
+   "last_active": "2026-09-14T08:52:15-04:00",
    "activity_today": 0
   },
   {
@@ -172,162 +172,11 @@
    "name": "Tesla Bot",
    "role": "Car climate control by voice",
    "cluster": "personal",
-   "status": "idle",
-   "last_active": "2026-12-07T09:24:46-05:00",
+   "status": "dormant",
+   "last_active": null,
    "activity_today": 0
   }
  ],
- "ticker": [
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-09T12:35:17-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-09T12:35:07-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-09T11:05:36-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-09T11:05:28-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-09T10:33:37-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-09T10:16:03-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-09T10:03:51-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-09T09:31:55-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-09T09:31:22-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T20:59:27-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-08T20:58:56-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T19:48:16-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T15:17:17-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-08T15:17:05-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-08T12:38:07-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T12:26:39-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T10:34:02-05:00"
-  },
-  {
-   "bot": "live-bot-map",
-   "label": "finished a step",
-   "at": "2026-12-08T09:48:42-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T09:46:53-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-08T09:46:42-05:00"
-  },
-  {
-   "bot": "alfred",
-   "label": "finished a step",
-   "at": "2026-12-08T09:31:47-05:00"
-  },
-  {
-   "bot": "alfred",
-   "label": "got a new request",
-   "at": "2026-12-08T09:30:36-05:00"
-  },
-  {
-   "bot": "live-bot-map",
-   "label": "finished a step",
-   "at": "2026-12-08T09:28:01-05:00"
-  },
-  {
-   "bot": "brand-deal-radar",
-   "label": "finished a step",
-   "at": "2026-12-08T09:26:56-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T09:24:19-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-08T09:22:28-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-08T09:22:03-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "got a new request",
-   "at": "2026-12-08T09:21:42-05:00"
-  },
-  {
-   "bot": "security-bot",
-   "label": "finished a step",
-   "at": "2026-12-08T09:20:56-05:00"
-  },
-  {
-   "bot": "security-bot",
-   "label": "got a new request",
-   "at": "2026-12-08T09:20:40-05:00"
-  }
- ],
+ "ticker": [],
  "projects": []
 }
