@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T08:01:56-05:00",
+ "generated_at": "2026-12-16T08:01:41-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 14,
-  "active": 1,
-  "today": 1
+  "active": 0,
+  "today": 0
  },
  "clusters": [
   {
@@ -46,7 +46,7 @@
    "name": "Alfred",
    "role": "Folded into Chief of Staff Bot",
    "cluster": "command",
-   "status": "idle",
+   "status": "dormant",
    "last_active": "2026-12-08T09:31:47-05:00",
    "activity_today": 0
   },
@@ -64,9 +64,9 @@
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "active",
-   "last_active": "2026-12-15T07:55:02-05:00",
-   "activity_today": 19
+   "status": "idle",
+   "last_active": "2026-12-15T22:29:44-05:00",
+   "activity_today": 0
   },
   {
    "id": "copy-humanizer",
@@ -172,6 +172,66 @@
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
+   "at": "2026-12-15T22:29:44-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-15T22:21:00-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-15T22:00:08-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-15T21:59:50-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-15T18:47:19-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-15T18:47:02-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-15T09:47:38-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-15T09:43:52-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-15T09:27:01-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-15T09:23:36-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-15T08:22:36-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-15T08:22:17-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
    "at": "2026-12-15T07:55:02-05:00"
   },
   {
@@ -258,66 +318,6 @@
    "bot": "chief-of-staff-bot",
    "label": "got a new request",
    "at": "2026-12-14T08:37:48-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T08:05:08-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-13T17:45:56-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-13T17:45:23-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-13T16:48:22-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-13T16:48:18-05:00"
-  },
-  {
-   "bot": "security-bot",
-   "label": "finished a step",
-   "at": "2026-12-13T16:35:39-05:00"
-  },
-  {
-   "bot": "security-bot",
-   "label": "got a new request",
-   "at": "2026-12-13T16:34:40-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-13T16:28:08-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-13T16:28:00-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-13T16:07:22-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-13T16:07:14-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-13T15:46:56-05:00"
   }
  ],
  "projects": []
