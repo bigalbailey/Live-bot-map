@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T08:01:41-05:00",
+ "generated_at": "2026-12-17T08:00:35-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
   "bots": 14,
-  "active": 0,
-  "today": 0
+  "active": 2,
+  "today": 2
  },
  "clusters": [
   {
@@ -55,18 +55,18 @@
    "name": "Brand Deal Radar",
    "role": "Creator programs and brand leads",
    "cluster": "growth",
-   "status": "idle",
-   "last_active": "2026-12-14T09:42:30-05:00",
-   "activity_today": 0
+   "status": "active",
+   "last_active": "2026-12-17T07:59:44-05:00",
+   "activity_today": 4
   },
   {
    "id": "chief-of-staff-bot",
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-15T22:29:44-05:00",
-   "activity_today": 0
+   "status": "active",
+   "last_active": "2026-12-17T07:59:06-05:00",
+   "activity_today": 26
   },
   {
    "id": "copy-humanizer",
@@ -155,7 +155,7 @@
    "role": "Weekly restaurant growth digest",
    "cluster": "growth",
    "status": "idle",
-   "last_active": "2026-12-14T11:20:33-05:00",
+   "last_active": "2026-12-16T09:02:03-05:00",
    "activity_today": 0
   },
   {
@@ -170,154 +170,154 @@
  ],
  "ticker": [
   {
-   "bot": "chief-of-staff-bot",
+   "bot": "brand-deal-radar",
    "label": "finished a step",
-   "at": "2026-12-15T22:29:44-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-15T22:21:00-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-15T22:00:08-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-15T21:59:50-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-15T18:47:19-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-15T18:47:02-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-15T09:47:38-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-15T09:43:52-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-15T09:27:01-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-15T09:23:36-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-15T08:22:36-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-15T08:22:17-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-15T07:55:02-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-15T07:54:50-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T19:42:10-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-14T19:39:03-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-14T13:43:15-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T13:42:42-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T11:31:40-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-14T11:31:27-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T11:20:33-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "got a new request",
-   "at": "2026-12-14T11:19:03-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "got a new request",
-   "at": "2026-12-14T10:58:56-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T10:58:12-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T10:54:32-05:00"
+   "at": "2026-12-17T07:59:44-05:00"
   },
   {
    "bot": "brand-deal-radar",
-   "label": "finished a step",
-   "at": "2026-12-14T09:42:30-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
-   "label": "finished a step",
-   "at": "2026-12-14T09:23:19-05:00"
-  },
-  {
-   "bot": "shorty-short-form-creator",
    "label": "got a new request",
-   "at": "2026-12-14T09:23:10-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-14T08:37:55-05:00"
+   "at": "2026-12-17T07:59:30-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
    "label": "got a new request",
-   "at": "2026-12-14T08:37:48-05:00"
+   "at": "2026-12-17T07:59:06-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-17T07:58:43-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-17T07:38:34-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-17T07:37:39-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T14:21:53-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T14:18:44-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T14:01:41-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T11:48:08-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T11:47:55-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T11:27:23-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T11:26:56-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T11:07:19-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T11:06:38-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T10:45:43-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T10:45:25-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T10:25:18-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T10:25:02-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T10:05:05-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T10:04:58-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T09:43:18-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T09:43:08-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T09:20:55-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T09:20:44-05:00"
+  },
+  {
+   "bot": "subway-sales-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T09:02:03-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-16T09:00:50-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T09:00:28-05:00"
+  },
+  {
+   "bot": "subway-sales-bot",
+   "label": "got a new request",
+   "at": "2026-12-16T08:57:11-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-15T22:29:44-05:00"
   }
  ],
  "projects": []
