@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T08:00:35-05:00",
+ "generated_at": "2026-12-17T08:42:49-05:00",
  "tz": "America/New_York",
  "tz_abbr": "ET",
  "counts": {
-  "bots": 14,
-  "active": 2,
-  "today": 2
+  "bots": 5,
+  "active": 1,
+  "today": 4
  },
  "clusters": [
   {
@@ -42,76 +42,13 @@
  ],
  "bots": [
   {
-   "id": "alfred",
-   "name": "Alfred",
-   "role": "Folded into Chief of Staff Bot",
-   "cluster": "command",
-   "status": "dormant",
-   "last_active": "2026-12-08T09:31:47-05:00",
-   "activity_today": 0
-  },
-  {
-   "id": "brand-deal-radar",
-   "name": "Brand Deal Radar",
-   "role": "Creator programs and brand leads",
-   "cluster": "growth",
-   "status": "active",
-   "last_active": "2026-12-17T07:59:44-05:00",
-   "activity_today": 4
-  },
-  {
    "id": "chief-of-staff-bot",
    "name": "Chief of Staff Bot",
    "role": "Routing, decisions and follow-through",
    "cluster": "command",
    "status": "active",
-   "last_active": "2026-12-17T07:59:06-05:00",
-   "activity_today": 26
-  },
-  {
-   "id": "copy-humanizer",
-   "name": "Copy Humanizer",
-   "role": "Folded into the polish skill",
-   "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-10T13:37:03-05:00",
-   "activity_today": 0
-  },
-  {
-   "id": "director",
-   "name": "Director",
-   "role": "Folded, playbook kept",
-   "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-10T13:34:29-05:00",
-   "activity_today": 0
-  },
-  {
-   "id": "inbox-manager",
-   "name": "Inbox Manager",
-   "role": "Folded into Chief of Staff Bot",
-   "cluster": "personal",
-   "status": "idle",
-   "last_active": "2026-12-10T13:34:26-05:00",
-   "activity_today": 0
-  },
-  {
-   "id": "librarian-bot",
-   "name": "Librarian Bot",
-   "role": "Folded into Chief of Staff Bot",
-   "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-10T13:37:17-05:00",
-   "activity_today": 0
-  },
-  {
-   "id": "live-bot-map",
-   "name": "Live Bot Map",
-   "role": "Folded into Chief of Staff Bot",
-   "cluster": "command",
-   "status": "idle",
-   "last_active": "2026-12-10T13:41:25-05:00",
-   "activity_today": 0
+   "last_active": "2026-12-17T08:42:07-05:00",
+   "activity_today": 68
   },
   {
    "id": "real-estate-bot",
@@ -127,57 +64,79 @@
    "name": "Security Bot",
    "role": "Account, device and spend checks",
    "cluster": "money",
-   "status": "idle",
-   "last_active": "2026-12-13T16:35:39-05:00",
-   "activity_today": 0
-  },
-  {
-   "id": "seo-bot",
-   "name": "SEO Bot",
-   "role": "Folded into Real Estate Bot (on hold)",
-   "cluster": "realestate",
-   "status": "idle",
-   "last_active": "2026-12-10T13:34:41-05:00",
-   "activity_today": 0
+   "status": "recent",
+   "last_active": "2026-12-17T08:10:39-05:00",
+   "activity_today": 21
   },
   {
    "id": "shorty-short-form-creator",
    "name": "Shorty · Short-Form creator",
    "role": "Short-form videos, end to end",
    "cluster": "content",
-   "status": "idle",
-   "last_active": "2026-12-14T09:23:19-05:00",
-   "activity_today": 0
+   "status": "recent",
+   "last_active": "2026-12-17T08:12:30-05:00",
+   "activity_today": 7
   },
   {
    "id": "subway-sales-bot",
    "name": "Subway sales bot",
    "role": "Weekly restaurant growth digest",
    "cluster": "growth",
-   "status": "idle",
-   "last_active": "2026-12-16T09:02:03-05:00",
-   "activity_today": 0
-  },
-  {
-   "id": "tesla-bot",
-   "name": "Tesla Bot",
-   "role": "Folded into Chief of Staff Bot",
-   "cluster": "personal",
-   "status": "dormant",
-   "last_active": "2026-12-07T09:24:46-05:00",
-   "activity_today": 0
+   "status": "recent",
+   "last_active": "2026-12-17T08:12:23-05:00",
+   "activity_today": 6
   }
  ],
  "ticker": [
   {
-   "bot": "brand-deal-radar",
-   "label": "finished a step",
-   "at": "2026-12-17T07:59:44-05:00"
+   "bot": "chief-of-staff-bot",
+   "label": "got a new request",
+   "at": "2026-12-17T08:42:07-05:00"
   },
   {
-   "bot": "brand-deal-radar",
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-17T08:24:39-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
    "label": "got a new request",
-   "at": "2026-12-17T07:59:30-05:00"
+   "at": "2026-12-17T08:21:22-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "finished a step",
+   "at": "2026-12-17T08:12:30-05:00"
+  },
+  {
+   "bot": "subway-sales-bot",
+   "label": "finished a step",
+   "at": "2026-12-17T08:12:23-05:00"
+  },
+  {
+   "bot": "shorty-short-form-creator",
+   "label": "got a new request",
+   "at": "2026-12-17T08:12:18-05:00"
+  },
+  {
+   "bot": "subway-sales-bot",
+   "label": "got a new request",
+   "at": "2026-12-17T08:12:16-05:00"
+  },
+  {
+   "bot": "security-bot",
+   "label": "finished a step",
+   "at": "2026-12-17T08:10:39-05:00"
+  },
+  {
+   "bot": "security-bot",
+   "label": "got a new request",
+   "at": "2026-12-17T08:09:53-05:00"
+  },
+  {
+   "bot": "chief-of-staff-bot",
+   "label": "finished a step",
+   "at": "2026-12-17T08:04:33-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
@@ -187,12 +146,7 @@
   {
    "bot": "chief-of-staff-bot",
    "label": "finished a step",
-   "at": "2026-12-17T07:58:43-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-17T07:38:34-05:00"
+   "at": "2026-12-17T07:43:17-05:00"
   },
   {
    "bot": "chief-of-staff-bot",
@@ -283,41 +237,6 @@
    "bot": "chief-of-staff-bot",
    "label": "got a new request",
    "at": "2026-12-16T09:43:08-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-16T09:20:55-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-16T09:20:44-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "finished a step",
-   "at": "2026-12-16T09:02:03-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-16T09:00:50-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "got a new request",
-   "at": "2026-12-16T09:00:28-05:00"
-  },
-  {
-   "bot": "subway-sales-bot",
-   "label": "got a new request",
-   "at": "2026-12-16T08:57:11-05:00"
-  },
-  {
-   "bot": "chief-of-staff-bot",
-   "label": "finished a step",
-   "at": "2026-12-15T22:29:44-05:00"
   }
  ],
  "projects": []
